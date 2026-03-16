@@ -1,0 +1,1 @@
+Remove-Item PDFMetadataEditor.exe -Force -ErrorAction SilentlyContinue; python -m nuitka --standalone --onefile --lto=yes --remove-output --output-filename=PDFMetadataEditor.exe --assume-yes-for-downloads --enable-plugin=tk-inter --windows-disable-console pdf_metadata_editor.py
